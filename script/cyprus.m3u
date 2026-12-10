@@ -1,15 +1,15 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="RIK 1" group-title="Live TV",RIK 1
+#EXTINF:-1 tvg-name="RIK 1" group-title="Live TV" tvg-logo="https://i.imgur.com/ujQHWGy.png",RIK 1
 https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
-#EXTINF:-1 tvg-name="ANT1" group-title="Live TV",ANT1
+#EXTINF:-1 tvg-name="ANT1" group-title="Live TV" tvg-logo="https://i.imgur.com/Cdsorf6.png",ANT1
 https://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8
-#EXTINF:-1 tvg-name="SIGMA" group-title="Live TV",SIGMA
+#EXTINF:-1 tvg-name="SIGMA" group-title="Live TV" tvg-logo="REPLACE_WITH_WORKING_SIGMA_LOGO_URL",SIGMA
 https://ottstream.iptv.prime-tel.net/streaming-web/SigmaLive/playlist.m3u8
-#EXTINF:-1 tvg-name="MEGA" group-title="Live TV",MEGA
+#EXTINF:-1 tvg-name="MEGA" group-title="Live TV" tvg-logo="https://i.imgur.com/Np7xLfk.png",MEGA
 https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
-#EXTINF:-1 tvg-name="GROOVY" group-title="Live TV",GROOVY
+#EXTINF:-1 tvg-name="GROOVY" group-title="Live TV" tvg-logo="https://i.imgur.com/K6Glpip.png",GROOVY
 https://web.onair-radio.eu/groovytv/groovytv/chunklist_w1859804103.m3u8
-#EXTINF:-1 tvg-name="CLASSIC" group-title="Live TV",CLASSIC
+#EXTINF:-1 tvg-name="CLASSIC" group-title="Live TV" tvg-logo="https://i.imgur.com/STyrob9.jpg",CLASSIC
 https://tv.mediacp.eu:8081/cinemaclassics/index.m3u8
-#EXTINF:-1 tvg-name="PANIK" group-title="Live TV",PANIK
+#EXTINF:-1 tvg-name="PANIK" group-title="Live TV" tvg-logo="https://i.imgur.com/KTtobgv.png",PANIK
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
