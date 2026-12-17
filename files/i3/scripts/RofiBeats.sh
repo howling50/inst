@@ -8,7 +8,11 @@ rofi_theme_1="$HOME/.config/rofi/config-rofi-Beats-menu.rasi"
 # Online Stations. Edit as required
 declare -A online_music=(
     ["Kiss FM Cyprus (Int'l Hits) 💋"]="https://kissfm.com.cy/live/"
-    ["Proto Live 🎧"]="http://r1.cloudskep.com/cybcr/cybc1/icecast.audio"
+	["Deejay 93.5 🎧"]="https://live3.istoikona.net/proxy/radiodeejay/stream"
+	["Choice FM 104.3 🎧"]="https://live3.istoikona.net:18364/stream"
+	["Dromos FM 100.5 🎧"]="https://dromoscyprus.live24.gr/dromoscyprus"
+	["ANT1 Radio 🎧"]="https://n09a-eu.rcs.revma.com/f4xvg13btc9uv?;listen.pls"
+	["Proto Live 🎧"]="http://r1.cloudskep.com/cybcr/cybc1/icecast.audio"
     ["Trito Live 🎧"]="http://r1.cloudskep.com/cybcr/cybc3/icecast.audio"
     ["Diesi Cyprus 🎧"]="http://r1.cloudskep.com/radio/diesi/icecast.audio"
     ["Mix FM Cyprus (Pop/Dance) 🎧"]="https://strm.mixlive.eu/mixfm/index.m3u8"
